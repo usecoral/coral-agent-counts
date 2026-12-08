@@ -2,9 +2,13 @@
 
 How many of this project's agents need you, are working, or are done, as a quiet line in the status bar.
 
-![Agent counts in Coral Terminal](preview.png)
+![Coral Terminal with Agent counts in the status bar, in Light](preview.png)
 
-A mod for [Coral Terminal](https://usecoral.app). The picture is drawn by Coral from these files, with sample agents.
+In Dark:
+
+![Coral Terminal with Agent counts in the status bar, in Dark](screenshots/dark.png)
+
+A mod for [Coral Terminal](https://usecoral.app). Real screenshots of Coral Terminal with Agent counts in the status bar, with Coral's sample projects.
 
 ## Install
 
@@ -21,6 +25,7 @@ Coral checks it and shows a card before anything is added. **Undo** takes it out
 ## What's inside
 
 - `mods/agent-counts/`: `mod.json` and `view.js`. It goes in the status bar, and you can move it anywhere.
+- `screenshots/`: the Dark screenshot.
 - `RECIPE.md`: the brief an agent can rebuild it from with an empty folder.
 
 ## What it can do
